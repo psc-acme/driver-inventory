@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/driver-inventory",
+    "description": "Package driver-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\DriverInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "illuminate/database": "^11.0",
+        "doctrine/collections": "^2.0",
+        "symfony/serializer": "^7.0",
+        "psr/cache": "^3.0",
+        "laravel/framework": "^11.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
